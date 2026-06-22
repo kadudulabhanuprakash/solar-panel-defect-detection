@@ -1,0 +1,29 @@
+# Checkpoints / Model Weights
+*.ckpt
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Output Results
+assets/output_results/
+
+# Operating System Files
+.DS_Store
+Thumbs.db

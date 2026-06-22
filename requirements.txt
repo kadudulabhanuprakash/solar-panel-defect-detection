@@ -1,0 +1,9 @@
+torch>=2.0.0
+torchvision>=0.15.0
+transformers==4.38.2
+pytorch-lightning==2.2.5
+pycocotools
+timm
+Pillow>=9.0.0
+numpy>=1.24.0
+matplotlib>=3.6.0
